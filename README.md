@@ -9,6 +9,8 @@ Landing page (`index.html`) that showcases and links to:
 | VDA-Tool          | https://vda-tool.vercel.app               |
 | Door Configurator | https://door-configurator-beta.vercel.app |
 | Project Tracker   | Offline only: runs from the AECOM server  |
+| Security Handbook | https://security-handbook.vercel.app      |
+| Site Walk         | https://site-walk-tau.vercel.app          |
 
 Pure black, monochrome design with each tool's own app icon. Works from phone to 4K.
 
